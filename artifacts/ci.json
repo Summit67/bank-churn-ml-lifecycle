@@ -1,0 +1,56 @@
+{
+  "conclusion": "success",
+  "headSha": "0c2a864b4debabbd721d677a860c575c915dc5f0",
+  "status": "completed",
+  "steps": [
+    {
+      "conclusion": "success",
+      "name": "Set up job"
+    },
+    {
+      "conclusion": "success",
+      "name": "Run actions/checkout@v4"
+    },
+    {
+      "conclusion": "success",
+      "name": "Run actions/setup-python@v5"
+    },
+    {
+      "conclusion": "success",
+      "name": "Run python -m pip install -r requirements.txt"
+    },
+    {
+      "conclusion": "success",
+      "name": "Run python -m pipeline.run all logreg"
+    },
+    {
+      "conclusion": "success",
+      "name": "Run python -m pytest -q"
+    },
+    {
+      "conclusion": "success",
+      "name": "Run docker compose up -d --build api"
+    },
+    {
+      "conclusion": "success",
+      "name": "Run python smoke.py"
+    },
+    {
+      "conclusion": "success",
+      "name": "Run docker compose logs api"
+    },
+    {
+      "conclusion": "success",
+      "name": "Post Run actions/setup-python@v5"
+    },
+    {
+      "conclusion": "success",
+      "name": "Post Run actions/checkout@v4"
+    },
+    {
+      "conclusion": "success",
+      "name": "Complete job"
+    }
+  ],
+  "url": "https://github.com/Summit67/bank-churn-ml-lifecycle/actions/runs/49805983022"
+}

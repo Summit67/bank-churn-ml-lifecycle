@@ -1,6 +1,6 @@
 # Паспорт проекта · BankChurn v1
 
-[Репозиторий](https://github.com/Summit67/bank-churn-ml-lifecycle) · [Версия v1.0.0](https://github.com/Summit67/bank-churn-ml-lifecycle/tree/v1.0.0) · [Инструкция](README.md) · [Подтверждения](artifacts/README.md)
+[Репозиторий](https://github.com/Summit67/bank-churn-ml-lifecycle) · [Версия v1.0.1](https://github.com/Summit67/bank-churn-ml-lifecycle/tree/v1.0.1) · [Инструкция](README.md) · [Подтверждения](artifacts/README.md)
 
 ## Задача
 
@@ -10,7 +10,7 @@
 
 | Компонент | Версия и способ проверки |
 |---|---|
-| Код | Git-тег v1.0.0. Для исходных запусков до первого коммита сохранены SHA-256 кода и исходники в MLflow |
+| Код | Git-тег v1.0.1 с активным CI. Для исходных запусков до первого коммита сохранены SHA-256 кода и исходники в MLflow |
 | Данные | Kaggle Churn Modelling, 10 000 строк. SHA-256 архива в [prepare_data.py](prepare_data.py), CSV и eval в [mlflow.json](artifacts/mlflow.json) |
 | Обучение | Python 3.13.9, pandas 2.3.3, sklearn 1.7.2, MLflow 3.18.1. Seed 42, доли 70/15/15 |
 | Признаки v1 | OneHotEncoder для страны, пола, числа продуктов. StandardScaler для пяти числовых полей. Два бинарных признака без преобразования |
@@ -36,7 +36,7 @@
 
 1. В DAG `bank_churn_quality` подготовка входов предшествует оценке, проверке порогов и публикации. [Граф](artifacts/airflow.dot) и [история](artifacts/airflow.json) подтверждают успешный candidate_v1, отказ на validate в blocked_v1 и успех repeat_v1. Тест проверяет совпадение байтов повторной публикации.
 2. FastAPI предоставляет GET /health, GET /version и POST /predict. [Smoke-test](artifacts/smoke.json) дал 18 ответов 200 и два 422. В [тестах](tests/test_service.py) проверяются пустой, посторонний и слишком большой ввод, блокировка baseline и повтор. Команда проверки — `python -m pytest -q`.
-3. В [GitHub Actions](https://github.com/Summit67/bank-churn-ml-lifecycle/actions) предусмотрены проверка метрик, тесты и проверка собранного контейнера. Порядок локального повтора описан в README.
+3. [Запуск GitHub Actions № 49805983022](https://github.com/Summit67/bank-churn-ml-lifecycle/actions/runs/49805983022) для коммита 0c2a864 завершился успешно. Проверены пороги, тесты, сборка контейнера и 20 запросов к сервису. [Статусы шагов](artifacts/ci.json).
 
 ## Эксплуатация
 
