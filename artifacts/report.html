@@ -1,0 +1,19 @@
+<!doctype html><html lang="ru"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BankChurn · Отчёт о проверке</title>
+<style>
+body{background:#f3f6fa;color:#182e49;font:16px/1.5 'Segoe UI',sans-serif;margin:3% auto;padding:0 4%;max-width:1080px}
+h1{font-size:32px;margin:0}h2{margin:28px 0 10px;font-size:21px}
+p{color:#475b72;margin:8px 0}table{width:100%;border-collapse:collapse;background:white;font-variant-numeric:tabular-nums}
+td,th{text-align:left;padding:10px 14px;border-bottom:1px solid #dae3ed}th{color:white;background:#183653}
+.ok{color:#096451;background:#e4f7ef}.bad{color:#ab321e;background:#ffe9df}.skip{color:#634717;background:#fff3ce}
+small{font-weight:bold;color:#086951;letter-spacing:1px}a{color:#17578e}
+</style><main><small>BANKCHURN / V1 · ОТЧЁТ ПО ЖУРНАЛАМ</small>
+<h1>Проверка модели и откат сервиса</h1>
+<h2>Airflow · bank_churn_quality</h2><table><thead><tr><th>Запуск</th><th>prepare</th><th>evaluate</th><th>validate</th><th>publish</th></tr></thead><tbody><tr><td class="">candidate_v1</td><td class="ok">success</td><td class="ok">success</td><td class="ok">success</td><td class="ok">success</td></tr><tr><td class="">blocked_v1</td><td class="ok">success</td><td class="ok">success</td><td class="bad">failed</td><td class="skip">upstream_failed</td></tr><tr><td class="">repeat_v1</td><td class="ok">success</td><td class="ok">success</td><td class="ok">success</td><td class="ok">success</td></tr></tbody></table><p>Базовая модель получила F1 = 0. Проверка остановила выпуск. Повторный запуск логистической регрессии завершился успешно.</p>
+<h2>Docker · три серии по 20 корректных запросов</h2><table><thead><tr><th>Версия</th><th>Лимит, байт</th><th>Ошибки</th><th>p95, мс</th><th>Решение</th></tr></thead><tbody><tr><td class="">v1</td><td class="">4096</td><td class="">0%</td><td class="">0.584</td><td class="ok">Работает</td></tr><tr><td class="">v2-demo</td><td class="">64</td><td class="">100%</td><td class="">0.046</td><td class="bad">Откат</td></tr><tr><td class="">v1</td><td class="">4096</td><td class="">0%</td><td class="">0.665</td><td class="ok">Работает</td></tr></tbody></table><p>В демонстрации v2-demo лимит снизили до 64 байт. После возврата к 4096 байтам повторная проверка прошла успешно.</p>
+<h2>FastAPI · проверка всех 20 запросов</h2>
+<p>HTTP 200 получили 18 корректных примеров.
+HTTP 422 получили 2 ошибочных примера.</p>
+<p>Источники · <a href="airflow.json">Airflow CLI</a> · <a href="rollback.json">Журналы Docker</a> ·
+<a href="smoke.json">Ответы API</a></p></main></html>

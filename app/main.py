@@ -8,19 +8,18 @@ from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
 from fastapi.exceptions import RequestValidationError
 from pydantic import BaseModel, ConfigDict, Field
-from pipeline.run import ROOT, read
+from pipeline.run import inputs, read
 from pipeline.scoring import predict
 
 RELEASE = os.getenv("RELEASE", "v1")
 LIMIT = int(os.getenv("MAX_BYTES", "4096"))
 NAME = os.getenv("MODEL_NAME", "logreg")
 # Reuse the exact validated release built inside the image.
-candidates = list((ROOT / "runtime").glob(f"{NAME}-*/publish.json")) if NAME in ("baseline", "logreg") else []
-if len(candidates) != 1:
-    raise RuntimeError("Expected one published candidate. Run python -m pipeline.run all logreg in a clean workspace.")
-release = read(candidates[0])
+source, _, _, fingerprint, folder = inputs(NAME)
+release = read(folder / "publish.json")
 model = release["model"]
-if not release["passed"] or model["name"] != NAME:
+if (not release["passed"] or release["fingerprint"] != fingerprint
+        or model != {k: v for k, v in source.items() if k != "validation"}):
     raise RuntimeError("Invalid release")
 version = dict(release=RELEASE, model_version=model["version"], run_id=model["run_id"])
 app = FastAPI(title="Bank Churn", version=RELEASE)

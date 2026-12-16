@@ -20,14 +20,21 @@ def save(path, data):
     Path(tmp.name).replace(path)
 
 
-def stage(step, name):
-    if name not in ("baseline", "logreg") or step not in STEPS:
+def inputs(name):
+    if name not in ("baseline", "logreg"):
         raise ValueError("Unknown step or model")
     model = read(ROOT / f"models/{name}.json")
     rules = read(ROOT / "eval/gate_v1.json")
     cases = [json.loads(line) for line in (ROOT / "eval/cases_v1.jsonl").read_text().splitlines()]
     fingerprint = hashlib.sha256(json.dumps([model, rules, cases], sort_keys=True).encode()).hexdigest()
     folder = ROOT / "runtime" / (name + "-" + fingerprint[:16])
+    return model, rules, cases, fingerprint, folder
+
+
+def stage(step, name):
+    if step not in STEPS:
+        raise ValueError("Unknown step")
+    model, rules, cases, fingerprint, folder = inputs(name)
     folder.mkdir(exist_ok=True, parents=True)
     path = folder / f"{step}.json"
     if step == "prepare":
