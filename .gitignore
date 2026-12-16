@@ -1,0 +1,16 @@
+/churn-source.zip
+/data/churn.csv
+/.venv/
+.ipynb_checkpoints/
+__pycache__/
+/.mlflow-env/
+/mlflow.db*
+/mlruns/
+/mlartifacts/
+/.mlflow-logs/
+.env
+.pytest_cache/
+/.local/
+/runtime/
+/.airflow/
+*.log

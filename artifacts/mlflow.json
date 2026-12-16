@@ -1,0 +1,33 @@
+{
+  "experiment": "bank-churn",
+  "experiment_id": "1",
+  "tags": {
+    "code_sha256": "4fe91201bd5193f7c030aee2d8dc9b622b1ef3ad964cb0a9a8c1cef28532de0a",
+    "eval_version": "v1",
+    "eval_sha256": "6b715f3a44cf3f75fc4b5754e39f14c5f7dc2732f72732eb3525c67e4c671e8c",
+    "data_sha256": "fb923fc409ff8db37c4f992eb59e10734ac9262c3bf5f3b971b907f88eca52a9",
+    "feature_version": "v1"
+  },
+  "runs": {
+    "baseline": {
+      "run_id": "e9be39254ad1479aa718e1a30e4769e3",
+      "validation_f1": 0.0,
+      "cases_f1": 0.0,
+      "gate_passed": 0
+    },
+    "logreg": {
+      "run_id": "12b59685514e4452ab7dd07ebf51b571",
+      "validation_f1": 0.5807228915662651,
+      "cases_f1": 0.8421052631578947,
+      "gate_passed": 1
+    }
+  },
+  "request": {
+    "request_id": "e36f3595-f09a-484d-9a8b-f4e82d78e50a",
+    "run_id": "12b59685514e4452ab7dd07ebf51b571",
+    "model_uri": "models:/BankChurn/1",
+    "case_id": "v1-01",
+    "prediction": 0,
+    "latency_ms": 2.094
+  }
+}

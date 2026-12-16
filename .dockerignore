@@ -1,0 +1,11 @@
+*
+!app
+!app/**
+!models
+!models/**
+!eval
+!eval/**
+!pipeline
+!pipeline/**
+!requirements.txt
+**/__pycache__

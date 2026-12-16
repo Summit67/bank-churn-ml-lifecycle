@@ -1,0 +1,6 @@
+{
+  "version": "v1",
+  "min_validation_f1": 0.55,
+  "min_cases_f1": 0.50,
+  "invalid_http_status": 422
+}

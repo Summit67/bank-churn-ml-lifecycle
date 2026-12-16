@@ -1,0 +1,10 @@
+digraph bank_churn_quality {
+	graph [label=bank_churn_quality labelloc=t rankdir=LR]
+	evaluate [color="#000000" fillcolor="#ffefeb" label=evaluate shape=rectangle style="filled,rounded"]
+	prepare [color="#000000" fillcolor="#ffefeb" label=prepare shape=rectangle style="filled,rounded"]
+	publish [color="#000000" fillcolor="#ffefeb" label=publish shape=rectangle style="filled,rounded"]
+	validate [color="#000000" fillcolor="#ffefeb" label=validate shape=rectangle style="filled,rounded"]
+	evaluate -> validate
+	prepare -> evaluate
+	validate -> publish
+}
