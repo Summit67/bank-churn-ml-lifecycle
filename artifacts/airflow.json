@@ -1,0 +1,104 @@
+{
+  "blocked_v1": [
+    {
+      "dag_id": "bank_churn_quality",
+      "execution_date": "2026-12-16T16:00:33+03:00",
+      "task_id": "prepare",
+      "state": "success",
+      "start_date": "2026-12-16T16:00:43.602937+03:00",
+      "end_date": "2026-12-16T16:00:43.737067+03:00"
+    },
+    {
+      "dag_id": "bank_churn_quality",
+      "execution_date": "2026-12-16T16:00:33+03:00",
+      "task_id": "evaluate",
+      "state": "success",
+      "start_date": "2026-12-16T16:00:45.759694+03:00",
+      "end_date": "2026-12-16T16:00:45.889507+03:00"
+    },
+    {
+      "dag_id": "bank_churn_quality",
+      "execution_date": "2026-12-16T16:00:33+03:00",
+      "task_id": "validate",
+      "state": "failed",
+      "start_date": "2026-12-16T16:00:47.807026+03:00",
+      "end_date": "2026-12-16T16:00:47.911671+03:00"
+    },
+    {
+      "dag_id": "bank_churn_quality",
+      "execution_date": "2026-12-16T16:00:33+03:00",
+      "task_id": "publish",
+      "state": "upstream_failed",
+      "start_date": "2026-12-16T16:00:47.967231+03:00",
+      "end_date": "2026-12-16T16:00:47.967231+03:00"
+    }
+  ],
+  "repeat_v1": [
+    {
+      "dag_id": "bank_churn_quality",
+      "execution_date": "2026-12-16T16:00:35+03:00",
+      "task_id": "prepare",
+      "state": "success",
+      "start_date": "2026-12-16T16:00:50.512311+03:00",
+      "end_date": "2026-12-16T16:00:50.621593+03:00"
+    },
+    {
+      "dag_id": "bank_churn_quality",
+      "execution_date": "2026-12-16T16:00:35+03:00",
+      "task_id": "evaluate",
+      "state": "success",
+      "start_date": "2026-12-16T16:00:52.64248+03:00",
+      "end_date": "2026-12-16T16:00:52.755667+03:00"
+    },
+    {
+      "dag_id": "bank_churn_quality",
+      "execution_date": "2026-12-16T16:00:35+03:00",
+      "task_id": "validate",
+      "state": "success",
+      "start_date": "2026-12-16T16:00:54.776842+03:00",
+      "end_date": "2026-12-16T16:00:54.951327+03:00"
+    },
+    {
+      "dag_id": "bank_churn_quality",
+      "execution_date": "2026-12-16T16:00:35+03:00",
+      "task_id": "publish",
+      "state": "success",
+      "start_date": "2026-12-16T16:00:57.105395+03:00",
+      "end_date": "2026-12-16T16:00:57.442839+03:00"
+    }
+  ],
+  "candidate_v1": [
+    {
+      "dag_id": "bank_churn_quality",
+      "execution_date": "2026-12-16T16:00:31+03:00",
+      "task_id": "prepare",
+      "state": "success",
+      "start_date": "2026-12-16T16:00:34.233351+03:00",
+      "end_date": "2026-12-16T16:00:34.347064+03:00"
+    },
+    {
+      "dag_id": "bank_churn_quality",
+      "execution_date": "2026-12-16T16:00:31+03:00",
+      "task_id": "evaluate",
+      "state": "success",
+      "start_date": "2026-12-16T16:00:36.387609+03:00",
+      "end_date": "2026-12-16T16:00:36.491034+03:00"
+    },
+    {
+      "dag_id": "bank_churn_quality",
+      "execution_date": "2026-12-16T16:00:31+03:00",
+      "task_id": "validate",
+      "state": "success",
+      "start_date": "2026-12-16T16:00:38.50001+03:00",
+      "end_date": "2026-12-16T16:00:38.604595+03:00"
+    },
+    {
+      "dag_id": "bank_churn_quality",
+      "execution_date": "2026-12-16T16:00:31+03:00",
+      "task_id": "publish",
+      "state": "success",
+      "start_date": "2026-12-16T16:00:40.557116+03:00",
+      "end_date": "2026-12-16T16:00:40.657576+03:00"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "release": "v1",
+  "model_version": "models:/BankChurn/1",
+  "run_id": "12b59685514e4452ab7dd07ebf51b571",
+  "events": [
+    {
+      "case": "v1-01",
+      "status": 200,
+      "request_id": "ab4e883efe3b4fd09892165a92d29617",
+      "prediction": 0,
+      "model_version": "models:/BankChurn/1",
+      "run_id": "12b59685514e4452ab7dd07ebf51b571",
+      "release": "v1"
+    },
+    {
+      "case": "v1-02",
+      "status": 200,
+      "request_id": "7704433a8c0d4ae3bc93e6cba390a4d9",
+      "prediction": 0,
+      "model_version": "models:/BankChurn/1",
+      "run_id": "12b59685514e4452ab7dd07ebf51b571",
+      "release": "v1"
+    },
+    {
+      "case": "v1-03",
+      "status": 200,
+      "request_id": "5b5cc608906146668a9a8e31635afd83",
+      "prediction": 0,
+      "model_version": "models:/BankChurn/1",
+      "run_id": "12b59685514e4452ab7dd07ebf51b571",
+      "release": "v1"
+    },
+    {
+      "case": "v1-04",
+      "status": 200,
+      "request_id": "bcfaa035ae15426e80571b255745883a",
+      "prediction": 0,
+      "model_version": "models:/BankChurn/1",
+      "run_id": "12b59685514e4452ab7dd07ebf51b571",
+      "release": "v1"
+    },
+    {
+      "case": "v1-05",
+      "status": 200,
+      "request_id": "beff5290eb4c41dabb8bcf918ca11f84",
+      "prediction": 0,
+      "model_version": "models:/BankChurn/1",
+      "run_id": "12b59685514e4452ab7dd07ebf51b571",
+      "release": "v1"
+    },
+    {
+      "case": "v1-06",
+      "status": 200,
+      "request_id": "1c3a94000963412b959575ed79f8434d",
+      "prediction": 1,
+      "model_version": "models:/BankChurn/1",
+      "run_id": "12b59685514e4452ab7dd07ebf51b571",
+      "release": "v1"
+    },
+    {
+      "case": "v1-07",
+      "status": 200,
+      "request_id": "f62f7b85352648d9a24cbe5e7780cb1c",
+      "prediction": 0,
+      "model_version": "models:/BankChurn/1",
+      "run_id": "12b59685514e4452ab7dd07ebf51b571",
+      "release": "v1"
+    },
+    {
+      "case": "v1-08",
+      "status": 200,
+      "request_id": "30ebb6a8027244a493235039d6e7dfa8",
+      "prediction": 0,
+      "model_version": "models:/BankChurn/1",
+      "run_id": "12b59685514e4452ab7dd07ebf51b571",
+      "release": "v1"
+    },
+    {
+      "case": "v1-09",
+      "status": 200,
+      "request_id": "fc59d4065b9d4fa8ae2ccb9d8f343cf8",
+      "prediction": 1,
+      "model_version": "models:/BankChurn/1",
+      "run_id": "12b59685514e4452ab7dd07ebf51b571",
+      "release": "v1"
+    },
+    {
+      "case": "v1-10",
+      "status": 200,
+      "request_id": "d7ce72f0144a49d48a0cbb6fd73e53f4",
+      "prediction": 1,
+      "model_version": "models:/BankChurn/1",
+      "run_id": "12b59685514e4452ab7dd07ebf51b571",
+      "release": "v1"
+    },
+    {
+      "case": "v1-11",
+      "status": 200,
+      "request_id": "0b5c984b4be84592a8420a2f13c0ced6",
+      "prediction": 1,
+      "model_version": "models:/BankChurn/1",
+      "run_id": "12b59685514e4452ab7dd07ebf51b571",
+      "release": "v1"
+    },
+    {
+      "case": "v1-12",
+      "status": 200,
+      "request_id": "39f8eda237864bdca3d3f26e71891abd",
+      "prediction": 1,
+      "model_version": "models:/BankChurn/1",
+      "run_id": "12b59685514e4452ab7dd07ebf51b571",
+      "release": "v1"
+    },
+    {
+      "case": "v1-13",
+      "status": 200,
+      "request_id": "e473d9d2c47443faac3492c39a0a0a56",
+      "prediction": 1,
+      "model_version": "models:/BankChurn/1",
+      "run_id": "12b59685514e4452ab7dd07ebf51b571",
+      "release": "v1"
+    },
+    {
+      "case": "v1-14",
+      "status": 200,
+      "request_id": "f7d29c0ba09e4a6b8bbadc2a107d0a3f",
+      "prediction": 1,
+      "model_version": "models:/BankChurn/1",
+      "run_id": "12b59685514e4452ab7dd07ebf51b571",
+      "release": "v1"
+    },
+    {
+      "case": "v1-15",
+      "status": 200,
+      "request_id": "e8e9524ff614478c809955db8b3c857b",
+      "prediction": 1,
+      "model_version": "models:/BankChurn/1",
+      "run_id": "12b59685514e4452ab7dd07ebf51b571",
+      "release": "v1"
+    },
+    {
+      "case": "v1-16",
+      "status": 200,
+      "request_id": "f4a599668ecb40ad98a6735df89ea568",
+      "prediction": 1,
+      "model_version": "models:/BankChurn/1",
+      "run_id": "12b59685514e4452ab7dd07ebf51b571",
+      "release": "v1"
+    },
+    {
+      "case": "v1-17",
+      "status": 200,
+      "request_id": "44cab4dfe4d84986927e00a26cf2aeca",
+      "prediction": 0,
+      "model_version": "models:/BankChurn/1",
+      "run_id": "12b59685514e4452ab7dd07ebf51b571",
+      "release": "v1"
+    },
+    {
+      "case": "v1-18",
+      "status": 200,
+      "request_id": "e9ae2d79b3bb40feb8dfab178a50c3be",
+      "prediction": 1,
+      "model_version": "models:/BankChurn/1",
+      "run_id": "12b59685514e4452ab7dd07ebf51b571",
+      "release": "v1"
+    },
+    {
+      "case": "v1-19",
+      "status": 422,
+      "error": "Invalid input",
+      "request_id": "99d9cae7d4b44228b0d1cb5b97f5049f",
+      "fields": [
+        "Age"
+      ]
+    },
+    {
+      "case": "v1-20",
+      "status": 422,
+      "error": "Invalid input",
+      "request_id": "eb862ba9c0404c38be554fb2e4e5664a",
+      "fields": [
+        "Balance"
+      ]
+    }
+  ]
+}

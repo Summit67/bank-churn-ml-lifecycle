@@ -1,0 +1,20 @@
+name: Bank churn
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements.txt
+      - run: python -m pipeline.run all logreg
+      - run: python -m pytest -q
+      - run: docker compose up -d --build api
+      - run: python smoke.py
+      - if: always()
+        run: docker compose logs api

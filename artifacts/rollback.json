@@ -1,0 +1,145 @@
+[
+  {
+    "release": "v1",
+    "max_bytes": 4096,
+    "requests": 20,
+    "error_rate": 0.0,
+    "p95_ms": 0.703,
+    "mean_inference_ms": 0.016575,
+    "rollback": false,
+    "samples": [
+      {
+        "request_id": "76e8d6180e6d4bdf9f86942a52338146",
+        "timestamp": 1797426335.0494297,
+        "status": 200,
+        "endpoint": "/predict",
+        "bytes": 170,
+        "latency_ms": 0.872,
+        "inference_ms": 0.043,
+        "release": "v1",
+        "model_version": "models:/BankChurn/1",
+        "run_id": "12b59685514e4452ab7dd07ebf51b571"
+      },
+      {
+        "request_id": "1cb3f4eee4674c61aac3328707e936b9",
+        "timestamp": 1797426335.0512512,
+        "status": 200,
+        "endpoint": "/predict",
+        "bytes": 170,
+        "latency_ms": 0.599,
+        "inference_ms": 0.0139,
+        "release": "v1",
+        "model_version": "models:/BankChurn/1",
+        "run_id": "12b59685514e4452ab7dd07ebf51b571"
+      },
+      {
+        "request_id": "bd6bff81415142d49c74645afd63351d",
+        "timestamp": 1797426335.0528224,
+        "status": 200,
+        "endpoint": "/predict",
+        "bytes": 170,
+        "latency_ms": 0.477,
+        "inference_ms": 0.017,
+        "release": "v1",
+        "model_version": "models:/BankChurn/1",
+        "run_id": "12b59685514e4452ab7dd07ebf51b571"
+      }
+    ],
+    "smoke_count": 20
+  },
+  {
+    "release": "v2-demo",
+    "max_bytes": 64,
+    "requests": 20,
+    "error_rate": 1.0,
+    "p95_ms": 0.071,
+    "mean_inference_ms": null,
+    "rollback": true,
+    "samples": [
+      {
+        "request_id": "8eac2323107543149cd3b4d26fb96ee5",
+        "timestamp": 1797426336.9254076,
+        "status": 413,
+        "endpoint": "unknown",
+        "bytes": 170,
+        "latency_ms": 0.075,
+        "inference_ms": null,
+        "release": "v2-demo",
+        "model_version": "models:/BankChurn/1",
+        "run_id": "12b59685514e4452ab7dd07ebf51b571"
+      },
+      {
+        "request_id": "f57397b966e541d2bb8f5e833b2d7be5",
+        "timestamp": 1797426336.9271147,
+        "status": 413,
+        "endpoint": "unknown",
+        "bytes": 170,
+        "latency_ms": 0.068,
+        "inference_ms": null,
+        "release": "v2-demo",
+        "model_version": "models:/BankChurn/1",
+        "run_id": "12b59685514e4452ab7dd07ebf51b571"
+      },
+      {
+        "request_id": "94d21513705e4ca886e401d2ca1d499e",
+        "timestamp": 1797426336.9289286,
+        "status": 413,
+        "endpoint": "unknown",
+        "bytes": 170,
+        "latency_ms": 0.042,
+        "inference_ms": null,
+        "release": "v2-demo",
+        "model_version": "models:/BankChurn/1",
+        "run_id": "12b59685514e4452ab7dd07ebf51b571"
+      }
+    ]
+  },
+  {
+    "release": "v1",
+    "max_bytes": 4096,
+    "requests": 20,
+    "error_rate": 0.0,
+    "p95_ms": 0.809,
+    "mean_inference_ms": 0.01386,
+    "rollback": false,
+    "samples": [
+      {
+        "request_id": "9d6f6dc566294592a1e84ae49123c52b",
+        "timestamp": 1797426338.750949,
+        "status": 200,
+        "endpoint": "/predict",
+        "bytes": 170,
+        "latency_ms": 1.448,
+        "inference_ms": 0.0339,
+        "release": "v1",
+        "model_version": "models:/BankChurn/1",
+        "run_id": "12b59685514e4452ab7dd07ebf51b571"
+      },
+      {
+        "request_id": "bff6fcedd5584548b13dffcd306f6429",
+        "timestamp": 1797426338.7538736,
+        "status": 200,
+        "endpoint": "/predict",
+        "bytes": 170,
+        "latency_ms": 0.809,
+        "inference_ms": 0.0219,
+        "release": "v1",
+        "model_version": "models:/BankChurn/1",
+        "run_id": "12b59685514e4452ab7dd07ebf51b571"
+      },
+      {
+        "request_id": "c01cafac236b4fb7865db68647042dd5",
+        "timestamp": 1797426338.756081,
+        "status": 200,
+        "endpoint": "/predict",
+        "bytes": 170,
+        "latency_ms": 0.71,
+        "inference_ms": 0.012,
+        "release": "v1",
+        "model_version": "models:/BankChurn/1",
+        "run_id": "12b59685514e4452ab7dd07ebf51b571"
+      }
+    ],
+    "smoke_count": 20
+  }
+]
